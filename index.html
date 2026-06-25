@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Website</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header */
+        .header{
+            background:#0b74b8;
+            color:white;
+            padding:15px;
+            text-align:center;
+        }
+
+        /* Navigation */
+        nav{
+            background:#ffffff;
+            padding:15px;
+            text-align:center;
+            border-bottom:2px solid #ddd;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:black;
+            margin:20px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:green;
+        }
+
+        /* Hero Section */
+        .hero{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:30px;
+            background:#eaf8ea;
+            gap:30px;
+        }
+
+        .hero img{
+            width:500px;
+            border-radius:10px;
+        }
+
+        .content{
+            width:40%;
+        }
+
+        .content h1{
+            color:green;
+            margin-bottom:20px;
+        }
+
+        .content p{
+            font-size:20px;
+            line-height:1.6;
+        }
+
+        /* About Section */
+        .about{
+            padding:40px;
+            text-align:center;
+        }
+
+        .about h2{
+            color:#0b74b8;
+            margin-bottom:20px;
+        }
+
+        /* Footer */
+        footer{
+            background:#0b74b8;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>KONGU ENGINEERING COLLEGE</h1>
+        <p>Transform Yourself</p>
+    </div>
+
+    <!-- Menu -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Departments</a>
+        <a href="#">Placement</a>
+        <a href="#">Admission</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Main Section -->
+    <section class="hero">
+
+        <img src="https://kongu.ac.in/images/kec.jpg"
+             alt="College Image">
+
+        <div class="content">
+            <h1>SMART INDIA HACKATHON 2025</h1>
+
+            <p>
+                Team HtwoO from KEC won the Smart India Hackathon
+                2025 Software Edition. Congratulations to all the
+                winners and mentors.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="about">
+        <h2>About KEC</h2>
+
+        <p>
+            Kongu Engineering College is one of the leading
+            autonomous institutions in Tamil Nadu with excellent
+            placement records and academic achievements.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Kongu Engineering College | All Rights Reserved
+    </footer>
+
+</body>
+</html>
